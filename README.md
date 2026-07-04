@@ -418,4 +418,5 @@ customer-churn-prediction-retention-analytics/
 
 **Lakshmi Manya Eleti**
 
-Data Analytics | Machine Learning | Business Intelligence
+ML Engineer · MS Data Science, UMBC (Dec 2026)
+[LinkedIn](https://www.linkedin.com/in/lakshmi-manya-eleti-116142241/) · [GitHub](https://github.com/ManyaEleti)
